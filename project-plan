@@ -1,0 +1,49 @@
+# 🤖 AI Agent Engineering Course Overview: Mastering Agentic Architecture
+
+---
+
+## 👨‍🏫 Instructor: Ed Dunner
+
+* **Background:** Extensive career at **JP Morgan**, managing large engineering and science teams.
+* **Current Role:** **CTO Co-founder of Nebula** (AI startup).
+* **Previous Venture:** Founder of **untapped** (AI startup acquired in 2021).
+* **Expertise:** Speaker and instructor on LLM and AI topics, including the popular "LLM Engineering" course.
+
+---
+
+## 🎯 Course Objectives: The Three Pillars
+
+The curriculum is designed to provide **true expertise** in AI Agent Engineering, with a focus on immediate commercial application.
+
+1.  **Theory:** Understand **what agents are** and the principles of **agentic architecture**.
+2.  **Frameworks:** Work with actual platforms to **build and deploy** AI agents.
+3.  **Projects:** Get hands-on by building both entertaining and **commercial functionality** (B2B/B2C).
+
+---
+
+## 🗓️ Structured Curriculum: Six Weeks (Modules)
+
+The course is structured to build skills sequentially, with each week introducing a new tool or layer of complexity.
+
+| Week | Title | Core Focus / Concept | Key Project | Framework/Protocol |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** | **Foundations** | Grounding the basics: LLM interaction and agentic basics *without* a framework. | **Career Alter Ego** Agent | **Native LLM Interaction** |
+| **2** | **Framework 1** | Simple, elegant framework introduction. Building **guardrails**. | Deep Research Application | **OpenAI Agents SDK** |
+| **3** | **Framework 2** | The "fan favorite," low-code orchestration using a crew concept. | Building multiple projects with a **crew of agents**. | **CrewAI** |
+| **4** | **Framework 3** | Sophisticated, highly complex, and powerful full-code framework. | Leveraging advanced workflow and state management. | **LangGraph** |
+| **5** | **Framework 4** | An environment for multiple agents to **collaborate remotely**. | Projects utilizing multi-agent communication. | **Microsoft AutoGen** |
+| **6** | **Capstone & Protocol** | Bringing all skills together, focusing on cross-model collaboration. | **Financial Trading Simulation** (Capstone). | **MCP (Model Context Protocol)** from Anthropic |
+
+---
+
+## 🌟 Highlighted Major Projects (5-8)
+
+These projects represent the most advanced and commercially focused applications covered in the course.
+
+| Project # | Project Name | Key Functionality | Core Learning / Application |
+| :--- | :--- | :--- | :--- |
+| **1** | **Career Alter Ego** | A deployable agent that serves as a living resume, answering career questions about the user. | Deployment & Custom Knowledge Retrieval. |
+| **5** | **The Engineering Team** | A platform where agents (Lead, Front-End, Back-End, Tester) **collaborate to write production-ready software**. | Multi-Agent Collaboration & Software Engineering. |
+| **6** | **Sidekick** | An agent that runs locally, brings up a browser, and **interacts with the user** side-by-side to perform tasks. | Browser Automation & Real-Time Interaction. |
+| **7** | **Creator** | An agentic framework that is **capable of creating and generating new agents** itself. | Meta-Programming and Agent Proliferation. |
+| **8** | **Capstone Project: Financial Trading Simulation** | Multiple agents search for real-time news and data (stock prices, SEC filings) to make **simulated buy/sell decisions** on a virtual market. | Advanced Tooling, Real-Time Data Integration, and Complex Decision Making. |
